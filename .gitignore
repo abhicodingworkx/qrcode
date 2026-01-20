@@ -1,0 +1,125 @@
+# OSX
+#
+.DS_Store
+
+**/.env
+**/.env.regional
+**/.env.sg
+**/.env.*
+keys.*.json
+**/android/gradle.properties.prod
+**/android/app/sph-release-key.keystore
+
+# Xcode
+#
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+**/.xcode.env.local
+**/tmp.xcconfig
+
+# Android/IntelliJ
+#
+build/
+.idea
+.gradle
+local.properties
+*.iml
+*.hprof
+.cxx/
+**/link-assets-manifest.json
+.kotlin/
+
+# node.js
+#
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# BUCK
+buck-out/
+\.buckd/
+#*.keystore
+#!debug.keystore
+
+# fastlane
+#
+# It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
+# screenshots whenever they are needed.
+# For more information about the recommended setup visit:
+# https://docs.fastlane.tools/best-practices/source-control/
+
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Bundle artifact
+*.jsbundle
+
+# CocoaPods
+**/Pods/
+/vendor/bundle/
+
+# react-native-config codegen
+
+# iOS
+# ios/build/
+# ios/Pods/
+# ios/**/*.cer
+ios/**/*.dSYM.zip
+# ios/**/*.ipa
+ios/**/*.mobileprovision
+# ios/**/*.p8
+ios/**/*.p12
+# ios/**/xcuserdata
+# ios/tmp.xcconfig
+
+# Android
+# .gradle/
+# android/.gradle/
+# android/.idea/
+# android/app/build/
+# android/app/debug/
+# android/app/release/
+# android/build/
+# android/gradle/wrapper/dists/
+# android/local.properties
+# android/**/*.aab
+android/**/*.apk
+android/app/keystore.jks
+# android/**/*.jks
+
+# Fastlane
+# **/fastlane/report.xml
+# Temporary files created by Metro to check the health of the file watcher
+.metro-health-check*
+
+# Sentry
+**/sentry.properties
+
+# testing
+/coverage
+
+# Yarn
+# https://yarnpkg.com/getting-started/qa#which-files-should-be-gitignored
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
